@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "bonebot",
+  "version": "${version}",
+  "name": "BoneBot",
+  "description": "Buys bones in /shop and delivers them to the highest bone order in /order, in a loop.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["bananabot.BoneBot"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
